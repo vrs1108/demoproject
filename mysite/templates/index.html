@@ -1,0 +1,22 @@
+<h3>Welcome to my Home Page</h3>
+<!-- <a href="{% url 'aboutus' %}">About us</a> <br>
+<a href="{% url 'service' %}">Service</a> <br>
+<a href="{% url 'contactus' %}">contactus</a> <br>
+<!-- <a href="{% url 'contactus' %}">contactus</a> <br> -->
+<!--create django url in DTL format-->
+<!-- Name = {{name}}<br>
+Roll No = {{stud_id}}<br>
+Email = {{email_id}}<br>
+ Jinja pattern --> 
+ <!--Addition of two number-->
+
+ <form action="{% url 'SI' %}" method="POST">
+    {% csrf_token %}
+  <label for="fname">Enter First value:</label>
+  <input type="text" id="fname" name="fvalue1"><br><br>
+  <label for="lname">Enter Second value:</label>
+  <input type="text" id="lname" name="fvalue2"><br><br>
+  <label for="lname">Enter Third value:</label>
+  <input type="text" id="lname" name="fvalue3"><br><br>
+  <input type="submit" value="Submit">
+</form>

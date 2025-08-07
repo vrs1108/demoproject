@@ -1,0 +1,24 @@
+# Virtual environment
+newenv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# SQLite database (only if it's for development)
+db.sqlite3
+
+# Media files (user uploads, temporary content)
+media/
+
+# VS Code or editor configs (optional)
+.vscode/
+*.code-workspace
+
+# Django migrations (optional: keep them if collaborating or versioning DB schema)
+# bookstoreapp/migrations/
+
+# OS files
+.DS_Store
+Thumbs.db
